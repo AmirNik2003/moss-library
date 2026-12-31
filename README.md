@@ -1,10 +1,15 @@
 # 🌲 The Moss Library
 
+
 **A magical study dashboard that turns your exam prep into a place you actually want to return to.**
+
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-Open_the_library-3f6212?style=for-the-badge)](https://amirnik2003.github.io/moss-library/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-gold?style=for-the-badge)](LICENSE)
+[![No account needed](https://img.shields.io/badge/No_account-Data_stays_in_your_browser-365314?style=for-the-badge)](#-privacy)
 
 Dark moss-green, parchment and gold — a quiet library in the forest where your plan, habits, focus time and rewards live together. No account, no server: everything you enter stays in your own browser.
 
-### ▶️ [Open The Moss Library](https://amirnik2003.github.io/moss-library/)
+### ▶️ [Open The Moss Library](https://amirnik2003.github.io/moss-library/) · [فارسی](README.fa.md)
 
 ---
 
@@ -16,6 +21,7 @@ Studying is hard to start and easy to abandon. The Moss Library attacks both end
 - **Finishing feels good** — every tick bursts with gold sparkles and a soft chime. Your brain learns: done = reward.
 - **Time becomes visible** — focus sessions log themselves into Stats, so progress is something you can *see*, not guess.
 - **Rewards are earned, not stolen** — points from real study hours buy real-life treats in the Shop. Guilt-free, because you paid for them.
+
 
 ## 🧭 What's inside
 
